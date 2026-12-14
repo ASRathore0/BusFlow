@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-[76vh] sm:min-h-[82vh] flex items-center pt-24 pb-24 sm:pb-28 overflow-hidden bg-[#101B2B]"
+      className="relative min-h-[76vh] sm:min-h-[82vh] flex items-center justify-center pt-32 sm:pt-36 lg:pt-40 pb-24 sm:pb-32 overflow-hidden bg-[#101B2B]"
     >
       {/* Full-width cinematic coach background */}
       <div className="absolute inset-0">
@@ -15,24 +15,18 @@ export function Hero() {
           alt="Luxury AC tourist coach bus cruising along a highway"
           className="w-full h-full object-cover object-center scale-[1.02]"
         />
-        {/* Clean editorial dark navy gradient overlay for crisp legibility */}
+        {/* Clean editorial dark navy gradient overlay for crisp centered legibility */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              'linear-gradient(105deg, rgba(16, 27, 43, 0.92) 0%, rgba(16, 27, 43, 0.78) 48%, rgba(16, 27, 43, 0.42) 100%)',
-          }}
-        />
-        <div
-          className="absolute inset-x-0 bottom-0 h-32"
-          style={{
-            background: 'linear-gradient(to top, rgba(16, 27, 43, 0.85), transparent)',
+              'linear-gradient(180deg, rgba(16, 27, 43, 0.84) 0%, rgba(16, 27, 43, 0.72) 50%, rgba(16, 27, 43, 0.88) 100%)',
           }}
         />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-        <div className="max-w-2xl lg:max-w-3xl">
+        <div className="max-w-3xl mx-auto text-center flex flex-col items-center">
           {/* Subtle Trust & Location Indicator */}
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -72,7 +66,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-5 text-lg sm:text-xl text-slate-200 leading-relaxed max-w-xl font-normal"
+            className="mt-5 text-lg sm:text-xl text-slate-200 leading-relaxed max-w-xl mx-auto font-normal"
           >
             Reliable Bus &amp; Car Rental Services for Every Journey. Travel Together, Travel Better.
           </motion.p>
@@ -82,7 +76,7 @@ export function Hero() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.7, delay: 0.25 }}
-            className="mt-8 sm:mt-10 pt-6 border-t border-white/15 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-300"
+            className="mt-8 sm:mt-10 pt-6 border-t border-white/15 w-full flex flex-wrap items-center justify-center gap-x-6 gap-y-2.5 text-xs sm:text-sm text-slate-300"
           >
             <span className="inline-flex items-center gap-2">
               <ShieldCheck className="w-4 h-4 text-[#D6A64F]" />
