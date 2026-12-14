@@ -59,10 +59,7 @@ export function App() {
         <Navbar onBookClick={handleBookScroll} />
 
         <main className="flex-1">
-          <Hero
-            onExploreFleet={() => scrollToSection('#fleet')}
-            onGetQuote={handleBookScroll}
-          />
+          <Hero />
 
           <QuickBooking draft={enquiryDraft} />
 

@@ -1,17 +1,12 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, MapPin, ShieldCheck, Star } from 'lucide-react';
+import { MapPin, ShieldCheck, Star } from 'lucide-react';
 import { BUSINESS_INFO } from '../data/business';
 
-interface HeroProps {
-  onExploreFleet: () => void;
-  onGetQuote: () => void;
-}
-
-export function Hero({ onExploreFleet, onGetQuote }: HeroProps) {
+export function Hero() {
   return (
     <section
       id="home"
-      className="relative min-h-[88vh] sm:min-h-[92vh] flex items-center pt-24 pb-24 sm:pb-32 overflow-hidden bg-[#101B2B]"
+      className="relative min-h-[76vh] sm:min-h-[82vh] flex items-center pt-24 pb-24 sm:pb-28 overflow-hidden bg-[#101B2B]"
     >
       {/* Full-width cinematic coach background */}
       <div className="absolute inset-0">
@@ -82,37 +77,12 @@ export function Hero({ onExploreFleet, onGetQuote }: HeroProps) {
             Reliable Bus &amp; Car Rental Services for Every Journey. Travel Together, Travel Better.
           </motion.p>
 
-          {/* Primary & Secondary CTAs */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.65, delay: 0.24, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5"
-          >
-            <button
-              type="button"
-              onClick={onExploreFleet}
-              className="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-[#D6A64F] hover:bg-[#C4933B] text-[#101B2B] font-bold text-base shadow-lg shadow-[#101B2B]/30 transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
-            >
-              <span>Explore Our Fleet</span>
-              <ArrowRight className="w-5 h-5" />
-            </button>
-
-            <button
-              type="button"
-              onClick={onGetQuote}
-              className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/25 backdrop-blur-sm font-semibold text-base transition-all duration-200 cursor-pointer"
-            >
-              <span>Get a Free Quote</span>
-            </button>
-          </motion.div>
-
           {/* Clean service scope strip */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 0.7, delay: 0.35 }}
-            className="mt-10 pt-6 border-t border-white/15 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-300"
+            transition={{ duration: 0.7, delay: 0.25 }}
+            className="mt-8 sm:mt-10 pt-6 border-t border-white/15 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-300"
           >
             <span className="inline-flex items-center gap-2">
               <ShieldCheck className="w-4 h-4 text-[#D6A64F]" />
