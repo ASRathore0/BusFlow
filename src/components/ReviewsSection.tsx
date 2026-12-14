@@ -21,37 +21,45 @@ export function ReviewsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.25 }}
             transition={{ duration: 0.45 }}
-            className="shrink-0 bg-[#101B2B] text-white rounded-2xl p-5 sm:p-6 shadow-lg border border-white/10 flex flex-col sm:flex-row items-start sm:items-center gap-5"
+            className="w-full lg:w-auto shrink-0 bg-[#101B2B] text-white rounded-2xl p-5 sm:p-6 shadow-lg border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 sm:gap-6"
           >
-            <div>
-              <div className="flex items-baseline gap-1.5">
-                <span className="text-3xl sm:text-4xl font-extrabold text-white">
-                  {BUSINESS_INFO.googleRating}
-                </span>
-                <span className="text-sm font-medium text-slate-300">/ 5</span>
-              </div>
-              <div className="mt-1.5 flex items-center gap-1" aria-label="4.5 out of 5 stars">
-                {[0, 1, 2, 3].map((i) => (
-                  <Star key={i} className="w-4 h-4 fill-[#D6A64F] text-[#D6A64F]" />
-                ))}
-                {/* Half star visual */}
-                <span className="relative inline-flex w-4 h-4">
-                  <Star className="w-4 h-4 text-slate-500" />
-                  <span className="absolute inset-0 overflow-hidden w-1/2">
-                    <Star className="w-4 h-4 fill-[#D6A64F] text-[#D6A64F]" />
+            <div className="flex items-center justify-between sm:block gap-4">
+              <div>
+                <div className="flex items-baseline gap-1.5">
+                  <span className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+                    {BUSINESS_INFO.googleRating}
                   </span>
+                  <span className="text-sm font-medium text-slate-300">/ 5</span>
+                </div>
+                <p className="mt-1 text-xs font-semibold text-slate-300">
+                  {BUSINESS_INFO.googleReviewCount} Google Reviews
+                </p>
+              </div>
+
+              <div className="sm:mt-2 flex flex-col items-end sm:items-start gap-1">
+                <div className="flex items-center gap-1" aria-label="4.5 out of 5 stars">
+                  {[0, 1, 2, 3].map((i) => (
+                    <Star key={i} className="w-4 h-4 fill-[#D6A64F] text-[#D6A64F]" />
+                  ))}
+                  {/* Half star visual */}
+                  <span className="relative inline-flex w-4 h-4">
+                    <Star className="w-4 h-4 text-slate-500" />
+                    <span className="absolute inset-0 overflow-hidden w-1/2">
+                      <Star className="w-4 h-4 fill-[#D6A64F] text-[#D6A64F]" />
+                    </span>
+                  </span>
+                </div>
+                <span className="text-[11px] font-medium text-[#D6A64F] sm:hidden">
+                  Google Rating
                 </span>
               </div>
-              <p className="mt-1.5 text-xs font-semibold text-slate-300">
-                {BUSINESS_INFO.googleReviewCount} Google Reviews
-              </p>
             </div>
 
             <a
               href={BUSINESS_INFO.mapsQueryUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#D6A64F] hover:bg-[#C4933B] text-[#101B2B] font-bold text-sm transition-colors"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#D6A64F] hover:bg-[#C4933B] text-[#101B2B] font-bold text-sm transition-colors"
             >
               <span>View Google Reviews</span>
               <ExternalLink className="w-4 h-4" />
@@ -60,7 +68,7 @@ export function ReviewsSection() {
         </div>
 
         {/* 3 Verified Review Excerpts */}
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="mt-8 sm:mt-12 grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
           {GOOGLE_REVIEWS.map((review, index) => (
             <motion.blockquote
               key={review.id}
@@ -68,7 +76,7 @@ export function ReviewsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: index * 0.08 }}
-              className="p-7 rounded-2xl bg-[#F4F6F8] border border-slate-200/90 flex flex-col justify-between shadow-2xs"
+              className="p-5 sm:p-7 rounded-2xl bg-[#F4F6F8] border border-slate-200/90 flex flex-col justify-between shadow-2xs"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-5">

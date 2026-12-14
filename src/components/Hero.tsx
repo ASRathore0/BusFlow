@@ -43,23 +43,20 @@ export function Hero({ onExploreFleet, onGetQuote }: HeroProps) {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            className="inline-flex flex-wrap items-center gap-3 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs sm:text-sm text-white mb-6"
+            className="inline-flex items-center gap-2.5 sm:gap-3 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs sm:text-sm text-white mb-5 sm:mb-6 max-w-full overflow-hidden"
           >
-            <span className="inline-flex items-center gap-1.5 font-semibold text-[#D6A64F]">
-              <Star className="w-4 h-4 fill-[#D6A64F] text-[#D6A64F]" />
+            <span className="inline-flex items-center gap-1.5 font-semibold text-[#D6A64F] whitespace-nowrap">
+              <Star className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-[#D6A64F] text-[#D6A64F] shrink-0" />
               <span>{BUSINESS_INFO.googleRating} Google Rating</span>
             </span>
-            <span className="text-white/30" aria-hidden="true">
-              |
+            <span className="h-3.5 w-px bg-white/25 shrink-0" aria-hidden="true" />
+            <span className="text-slate-100 font-medium whitespace-nowrap">
+              {BUSINESS_INFO.googleReviewCount}+{' '}
+              <span className="hidden sm:inline">Customer </span>Reviews
             </span>
-            <span className="text-slate-100 font-medium">
-              {BUSINESS_INFO.googleReviewCount}+ Customer Reviews
-            </span>
-            <span className="hidden sm:inline text-white/30" aria-hidden="true">
-              ·
-            </span>
-            <span className="hidden sm:inline-flex items-center gap-1 text-slate-200">
-              <MapPin className="w-3.5 h-3.5 text-[#D6A64F]" />
+            <span className="hidden md:inline-block h-3.5 w-px bg-white/25 shrink-0" aria-hidden="true" />
+            <span className="hidden md:inline-flex items-center gap-1 text-slate-200 whitespace-nowrap">
+              <MapPin className="w-3.5 h-3.5 text-[#D6A64F] shrink-0" />
               Ranip, Ahmedabad
             </span>
           </motion.div>
