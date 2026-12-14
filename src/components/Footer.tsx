@@ -20,7 +20,7 @@ export function Footer() {
   const year = CURRENT_YEAR;
 
   return (
-    <footer className="bg-[#101B2B] text-slate-300 border-t border-white/10 pb-20 md:pb-0">
+    <footer className="bg-[#101B2B] text-slate-300 border-t border-white/10 pb-24 md:pb-0">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10">
           {/* Brand Introduction */}
